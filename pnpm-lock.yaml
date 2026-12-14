@@ -211,7 +211,7 @@ importers:
         version: 19.3.1(react@19.3.1)
       zephyr-rsbuild-plugin:
         specifier: ^1.0.1
-        version: 1.10.0(@rsbuild/core@2.3.10(@module-federation/runtime-tools@2.9.7))(@rspack/core@2.3.7(@module-federation/runtime-tools@2.9.7)(@swc/helpers@0.5.24))(supports-color@8.1.1)
+        version: 1.11.0(@rsbuild/core@2.3.10(@module-federation/runtime-tools@2.9.7))(@rspack/core@2.3.7(@module-federation/runtime-tools@2.9.7)(@swc/helpers@0.5.24))(supports-color@8.1.1)
     devDependencies:
       '@module-federation/rsbuild-plugin':
         specifier: ^2.9.3
@@ -251,7 +251,7 @@ importers:
         version: 19.3.1(react@19.3.1)
       zephyr-rsbuild-plugin:
         specifier: ^1.0.1
-        version: 1.10.0(@rsbuild/core@2.3.10(@module-federation/runtime-tools@2.9.7))(@rspack/core@2.3.7(@module-federation/runtime-tools@2.9.7)(@swc/helpers@0.5.24))(supports-color@8.1.1)
+        version: 1.11.0(@rsbuild/core@2.3.10(@module-federation/runtime-tools@2.9.7))(@rspack/core@2.3.7(@module-federation/runtime-tools@2.9.7)(@swc/helpers@0.5.24))(supports-color@8.1.1)
     devDependencies:
       '@module-federation/rsbuild-plugin':
         specifier: ^2.9.3
@@ -294,7 +294,7 @@ importers:
         version: 19.3.1(react@19.3.1)
       zephyr-rsbuild-plugin:
         specifier: ^1.0.1
-        version: 1.10.0(@rsbuild/core@2.3.10(@module-federation/runtime-tools@2.9.7))(@rspack/core@2.3.7(@module-federation/runtime-tools@2.9.7)(@swc/helpers@0.5.24))(supports-color@8.1.1)
+        version: 1.11.0(@rsbuild/core@2.3.10(@module-federation/runtime-tools@2.9.7))(@rspack/core@2.3.7(@module-federation/runtime-tools@2.9.7)(@swc/helpers@0.5.24))(supports-color@8.1.1)
     devDependencies:
       '@module-federation/rsbuild-plugin':
         specifier: ^2.9.3
@@ -2127,24 +2127,24 @@ packages:
     resolution: {integrity: sha512-c16PKLIRxBYpR3jSWsdS7SFp0COm5SOQdiFjY818dYFHJbMGuLBszpF07LBWmOS1uzrHa9VGdynsEgoeKy0oOQ==}
     engines: {node: '>=20'}
 
-  zephyr-agent@1.10.0:
-    resolution: {integrity: sha512-hl4LwfmChSDIs79vEyGGaBAwCPI0nOu4kKVGOp+nX29f9nCwrQ6ikPMIRhMnB9n4mh+CEn2W9eU2Ot7CSAYltw==}
+  zephyr-agent@1.11.0:
+    resolution: {integrity: sha512-a2BYYyOmj/wsbgqHzRssfBZ4SbFYE3zOxPD6tt3GvCH8rb2N/EaBfcKB6fnE/wa0nHyPbPYQ28h1wmZAGHEMHw==}
 
-  zephyr-edge-contract@1.10.0:
-    resolution: {integrity: sha512-f0lUqxHkuKbh6gRxCZkQpQDaO74NIuTkFIbwj0cWyaSfTKLzH0bdUg0d17oi0jNRa03/gfF7Enj8sgb+EB+5bw==}
+  zephyr-edge-contract@1.11.0:
+    resolution: {integrity: sha512-Htxr8IHOVRlPtPkhsRjRYhZlT+RjO0STyH+ASNZaYjPeV96y1EFL9ixeg2/0xpAtgGw1R/IP/LLTJtBlefoswg==}
 
-  zephyr-rsbuild-plugin@1.10.0:
-    resolution: {integrity: sha512-9WJ4LahPwAQT05aRQpGYBA/3X8o+k3RuGHcbG4Q6DFiTAYTjEC/2F1C0QgxDqIxAJNtiknbYdmX7jsTOGO0YQQ==}
+  zephyr-rsbuild-plugin@1.11.0:
+    resolution: {integrity: sha512-3vWXjUWWsIw2wzstck5zrRWH+hjssOizxdK21Z5SjO1N+RPkH9TDznFmRue3rJxfvtKam9q9SV9jrua1YHPHnQ==}
     peerDependencies:
       '@rsbuild/core': ^1.0.0 || ^2.0.0-0
 
-  zephyr-rspack-plugin@1.10.0:
-    resolution: {integrity: sha512-NZ/u6P+8BUlGr2xysaSEIeqwyrneGSvp5qjRNYNwnBopLGKyoWfaUuqWuc1GBtfZW10tsZsxN4CV7DJ+rKARGg==}
+  zephyr-rspack-plugin@1.11.0:
+    resolution: {integrity: sha512-0mWMquaWqFyxjmFP9WOJcmh1mbrZuONKm0IzttO4FlPz/AM0LdikKK0WpKaM+NKLETIBeQzGe0LLdYKykTAE9A==}
     peerDependencies:
       '@rspack/core': ^1.0.0 || ^2.0.0-0
 
-  zephyr-xpack-internal@1.10.0:
-    resolution: {integrity: sha512-Ue6PqF5M8AwhU3G6CtEOsFqY+KjhSEeRtKu2hTinL9YfMT01ImkM4EJ/xsMM3/ulaKTzTgtq634N9lYY8lJ+mw==}
+  zephyr-xpack-internal@1.11.0:
+    resolution: {integrity: sha512-/zQP2W5aGmmIRP0fYfskR2S44RUMb+eOtP8a/qE+Uua9t7zLq31FdDAKLc5/iysOi8zCigEenjkXpbk5HRArsQ==}
 
 snapshots:
 
@@ -3646,7 +3646,7 @@ snapshots:
       is-wsl: 3.1.1
       powershell-utils: 0.2.1
 
-  zephyr-agent@1.10.0(supports-color@8.1.1):
+  zephyr-agent@1.11.0(supports-color@8.1.1):
     dependencies:
       '@bybrave/proper-lockfile2': 5.0.0
       '@toon-format/toon': 4.4.0
@@ -3658,37 +3658,37 @@ snapshots:
       jiti: 2.7.0
       jose: 6.2.18
       open: 11.0.4
-      zephyr-edge-contract: 1.10.0
+      zephyr-edge-contract: 1.11.0
     transitivePeerDependencies:
       - kerberos
       - supports-color
 
-  zephyr-edge-contract@1.10.0: {}
+  zephyr-edge-contract@1.11.0: {}
 
-  zephyr-rsbuild-plugin@1.10.0(@rsbuild/core@2.3.10(@module-federation/runtime-tools@2.9.7))(@rspack/core@2.3.7(@module-federation/runtime-tools@2.9.7)(@swc/helpers@0.5.24))(supports-color@8.1.1):
+  zephyr-rsbuild-plugin@1.11.0(@rsbuild/core@2.3.10(@module-federation/runtime-tools@2.9.7))(@rspack/core@2.3.7(@module-federation/runtime-tools@2.9.7)(@swc/helpers@0.5.24))(supports-color@8.1.1):
     dependencies:
       '@rsbuild/core': 2.3.10(@module-federation/runtime-tools@2.9.7)
-      zephyr-agent: 1.10.0(supports-color@8.1.1)
-      zephyr-rspack-plugin: 1.10.0(@rspack/core@2.3.7(@module-federation/runtime-tools@2.9.7)(@swc/helpers@0.5.24))(supports-color@8.1.1)
-      zephyr-xpack-internal: 1.10.0(supports-color@8.1.1)
+      zephyr-agent: 1.11.0(supports-color@8.1.1)
+      zephyr-rspack-plugin: 1.11.0(@rspack/core@2.3.7(@module-federation/runtime-tools@2.9.7)(@swc/helpers@0.5.24))(supports-color@8.1.1)
+      zephyr-xpack-internal: 1.11.0(supports-color@8.1.1)
     transitivePeerDependencies:
       - '@rspack/core'
       - kerberos
       - supports-color
 
-  zephyr-rspack-plugin@1.10.0(@rspack/core@2.3.7(@module-federation/runtime-tools@2.9.7)(@swc/helpers@0.5.24))(supports-color@8.1.1):
+  zephyr-rspack-plugin@1.11.0(@rspack/core@2.3.7(@module-federation/runtime-tools@2.9.7)(@swc/helpers@0.5.24))(supports-color@8.1.1):
     dependencies:
       '@rspack/core': 2.3.7(@module-federation/runtime-tools@2.9.7)(@swc/helpers@0.5.24)
-      zephyr-agent: 1.10.0(supports-color@8.1.1)
-      zephyr-xpack-internal: 1.10.0(supports-color@8.1.1)
+      zephyr-agent: 1.11.0(supports-color@8.1.1)
+      zephyr-xpack-internal: 1.11.0(supports-color@8.1.1)
     transitivePeerDependencies:
       - kerberos
       - supports-color
 
-  zephyr-xpack-internal@1.10.0(supports-color@8.1.1):
+  zephyr-xpack-internal@1.11.0(supports-color@8.1.1):
     dependencies:
-      zephyr-agent: 1.10.0(supports-color@8.1.1)
-      zephyr-edge-contract: 1.10.0
+      zephyr-agent: 1.11.0(supports-color@8.1.1)
+      zephyr-edge-contract: 1.11.0
     transitivePeerDependencies:
       - kerberos
       - supports-color
