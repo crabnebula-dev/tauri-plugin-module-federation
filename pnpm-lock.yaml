@@ -338,13 +338,13 @@ importers:
     devDependencies:
       '@module-federation/vite':
         specifier: ^1.23.9
-        version: 1.26.0(typescript@7.0.2)(vite@8.4.2(@types/node@26.6.12)(jiti@2.7.0)(terser@5.51.4))
+        version: 1.26.0(typescript@7.0.2)(vite@8.4.3(@types/node@26.6.12)(jiti@2.7.0)(terser@5.51.4))
       '@vitejs/plugin-react':
         specifier: ^6.2.1
-        version: 6.3.1(vite@8.4.2(@types/node@26.6.12)(jiti@2.7.0)(terser@5.51.4))
+        version: 6.3.1(vite@8.4.3(@types/node@26.6.12)(jiti@2.7.0)(terser@5.51.4))
       vite:
         specifier: ^8.3.5
-        version: 8.4.2(@types/node@26.6.12)(jiti@2.7.0)(terser@5.51.4)
+        version: 8.4.3(@types/node@26.6.12)(jiti@2.7.0)(terser@5.51.4)
 
   example/vite-host:
     dependencies:
@@ -363,16 +363,16 @@ importers:
     devDependencies:
       '@module-federation/vite':
         specifier: ^1.23.9
-        version: 1.26.0(typescript@7.0.2)(vite@8.4.2(@types/node@26.6.12)(jiti@2.7.0)(terser@5.51.4))
+        version: 1.26.0(typescript@7.0.2)(vite@8.4.3(@types/node@26.6.12)(jiti@2.7.0)(terser@5.51.4))
       '@tauri-apps/cli':
         specifier: ^2.10.1
         version: 2.13.1
       '@vitejs/plugin-react':
         specifier: ^6.2.1
-        version: 6.3.1(vite@8.4.2(@types/node@26.6.12)(jiti@2.7.0)(terser@5.51.4))
+        version: 6.3.1(vite@8.4.3(@types/node@26.6.12)(jiti@2.7.0)(terser@5.51.4))
       vite:
         specifier: ^8.3.5
-        version: 8.4.2(@types/node@26.6.12)(jiti@2.7.0)(terser@5.51.4)
+        version: 8.4.3(@types/node@26.6.12)(jiti@2.7.0)(terser@5.51.4)
       wait-on:
         specifier: ^9.0.4
         version: 9.5.1(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)
@@ -2027,8 +2027,8 @@ packages:
     resolution: {integrity: sha512-BNGbWLfd0eUPabhkXUVm0j8uuvREyTh5ovRa/dyow/BqAbZJyC+5fU+IzQOzmAKzYqYRAISoRhdQr3eIZ/PXqg==}
     engines: {node: '>= 0.8'}
 
-  vite@8.4.2:
-    resolution: {integrity: sha512-d4dCHvfwICKgIMhjM/z7jeDck0b8i/Wx+gXXKNPeJ/kWiwssd8b0euHVSV1AXPJfnT/WcTIaxsueWBemexUpzw==}
+  vite@8.4.3:
+    resolution: {integrity: sha512-mnTcDbQ162pSk9n/6RODI/jK0pz5CbqL23sIqwq6QUB3yseRLQZQX0lzrKP73vccwiE0aKCcI/WDQVX2dlp2Yg==}
     engines: {node: ^20.19.0 || >=22.12.0}
     hasBin: true
     peerDependencies:
@@ -2344,12 +2344,12 @@ snapshots:
 
   '@module-federation/third-party-dts-extractor@2.9.7': {}
 
-  '@module-federation/vite@1.26.0(typescript@7.0.2)(vite@8.4.2(@types/node@26.6.12)(jiti@2.7.0)(terser@5.51.4))':
+  '@module-federation/vite@1.26.0(typescript@7.0.2)(vite@8.4.3(@types/node@26.6.12)(jiti@2.7.0)(terser@5.51.4))':
     dependencies:
       '@module-federation/dts-plugin': 2.9.7(typescript@7.0.2)
       '@module-federation/runtime': 2.9.7
       '@module-federation/sdk': 2.9.7
-      vite: 8.4.2(@types/node@26.6.12)(jiti@2.7.0)(terser@5.51.4)
+      vite: 8.4.3(@types/node@26.6.12)(jiti@2.7.0)(terser@5.51.4)
     transitivePeerDependencies:
       - bufferutil
       - typescript
@@ -2735,10 +2735,10 @@ snapshots:
   '@typescript/typescript-win32-x64@7.0.2':
     optional: true
 
-  '@vitejs/plugin-react@6.3.1(vite@8.4.2(@types/node@26.6.12)(jiti@2.7.0)(terser@5.51.4))':
+  '@vitejs/plugin-react@6.3.1(vite@8.4.3(@types/node@26.6.12)(jiti@2.7.0)(terser@5.51.4))':
     dependencies:
       '@rolldown/pluginutils': 1.1.2
-      vite: 8.4.2(@types/node@26.6.12)(jiti@2.7.0)(terser@5.51.4)
+      vite: 8.4.3(@types/node@26.6.12)(jiti@2.7.0)(terser@5.51.4)
 
   '@webassemblyjs/ast@1.14.1':
     dependencies:
@@ -3549,7 +3549,7 @@ snapshots:
 
   vary@1.1.2: {}
 
-  vite@8.4.2(@types/node@26.6.12)(jiti@2.7.0)(terser@5.51.4):
+  vite@8.4.3(@types/node@26.6.12)(jiti@2.7.0)(terser@5.51.4):
     dependencies:
       lightningcss: 1.33.0
       picomatch: 4.0.7
