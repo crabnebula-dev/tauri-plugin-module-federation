@@ -1,7 +1,7 @@
 {
 	"name": "tauri-plugin-module-federation",
 	"private": true,
-	"packageManager": "pnpm@12.30.0",
+	"packageManager": "pnpm@12.30.1",
 	"scripts": {
 		"dev": "turbo run dev --filter=example-host",
 		"dev:vite": "turbo run dev --filter=example-vite-host",
