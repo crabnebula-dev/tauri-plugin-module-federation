@@ -215,7 +215,7 @@ importers:
     devDependencies:
       '@module-federation/rsbuild-plugin':
         specifier: ^2.9.3
-        version: 2.9.7(@rsbuild/core@2.3.10(@module-federation/runtime-tools@2.9.7))(@rspack/core@2.3.7(@module-federation/runtime-tools@2.9.7)(@swc/helpers@0.5.24))(typescript@7.1.2)(webpack@5.114.0(lightningcss@1.33.0)(postcss@8.5.35))
+        version: 2.9.7(@rsbuild/core@2.3.10(@module-federation/runtime-tools@2.9.7))(@rspack/core@2.3.7(@module-federation/runtime-tools@2.9.7)(@swc/helpers@0.5.24))(typescript@7.1.2)(webpack@5.114.1(lightningcss@1.33.0)(postcss@8.5.35))
       '@rsbuild/core':
         specifier: ^2.3.1
         version: 2.3.10(@module-federation/runtime-tools@2.9.7)
@@ -233,7 +233,7 @@ importers:
         version: 7.1.2
       webpack:
         specifier: ^5.106.0
-        version: 5.114.0(lightningcss@1.33.0)(postcss@8.5.35)
+        version: 5.114.1(lightningcss@1.33.0)(postcss@8.5.35)
 
   example/guest-2:
     dependencies:
@@ -255,7 +255,7 @@ importers:
     devDependencies:
       '@module-federation/rsbuild-plugin':
         specifier: ^2.9.3
-        version: 2.9.7(@rsbuild/core@2.3.10(@module-federation/runtime-tools@2.9.7))(@rspack/core@2.3.7(@module-federation/runtime-tools@2.9.7)(@swc/helpers@0.5.24))(typescript@7.1.2)(webpack@5.114.0(lightningcss@1.33.0)(postcss@8.5.35))
+        version: 2.9.7(@rsbuild/core@2.3.10(@module-federation/runtime-tools@2.9.7))(@rspack/core@2.3.7(@module-federation/runtime-tools@2.9.7)(@swc/helpers@0.5.24))(typescript@7.1.2)(webpack@5.114.1(lightningcss@1.33.0)(postcss@8.5.35))
       '@rsbuild/core':
         specifier: ^2.3.1
         version: 2.3.10(@module-federation/runtime-tools@2.9.7)
@@ -273,7 +273,7 @@ importers:
         version: 7.1.2
       webpack:
         specifier: ^5.106.0
-        version: 5.114.0(lightningcss@1.33.0)(postcss@8.5.35)
+        version: 5.114.1(lightningcss@1.33.0)(postcss@8.5.35)
 
   example/host:
     dependencies:
@@ -298,7 +298,7 @@ importers:
     devDependencies:
       '@module-federation/rsbuild-plugin':
         specifier: ^2.9.3
-        version: 2.9.7(@rsbuild/core@2.3.10(@module-federation/runtime-tools@2.9.7))(@rspack/core@2.3.7(@module-federation/runtime-tools@2.9.7)(@swc/helpers@0.5.24))(typescript@7.1.2)(webpack@5.114.0(lightningcss@1.33.0)(postcss@8.5.35))
+        version: 2.9.7(@rsbuild/core@2.3.10(@module-federation/runtime-tools@2.9.7))(@rspack/core@2.3.7(@module-federation/runtime-tools@2.9.7)(@swc/helpers@0.5.24))(typescript@7.1.2)(webpack@5.114.1(lightningcss@1.33.0)(postcss@8.5.35))
       '@rsbuild/core':
         specifier: ^2.3.1
         version: 2.3.10(@module-federation/runtime-tools@2.9.7)
@@ -322,7 +322,7 @@ importers:
         version: 9.5.1(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)
       webpack:
         specifier: ^5.106.0
-        version: 5.114.0(lightningcss@1.33.0)(postcss@8.5.35)
+        version: 5.114.1(lightningcss@1.33.0)(postcss@8.5.35)
 
   example/vite-guest:
     dependencies:
@@ -2092,8 +2092,8 @@ packages:
     resolution: {integrity: sha512-b4GEBcvmxmkU8v5be9hcdtEKgV7TvtToOhCR/RZN2yqA5M02lAH00v1f7JzUhhmgcsrXFQXOYIeyHzdhHzItvQ==}
     engines: {node: '>=10.13.0'}
 
-  webpack@5.114.0:
-    resolution: {integrity: sha512-/fWEe5yZabAGtXE7JotwVt5X4x3pLs+RWhJspA3yStf1MrNWuh0VSPdUjPuhzBweyCXxitm1yl0aG9aiN68ZQw==}
+  webpack@5.114.1:
+    resolution: {integrity: sha512-4Qn2TjFK4qojchebykPuxbCMuivN1Ohzr7TtjfsnAsILgHoLBEhEXySI5TaHItJwJMpeyzXcMr889+tRVl5TSg==}
     engines: {node: '>=10.13.0'}
     hasBin: true
     peerDependencies:
@@ -2238,7 +2238,7 @@ snapshots:
       - bufferutil
       - utf-8-validate
 
-  '@module-federation/enhanced@2.9.7(@rspack/core@2.3.7(@module-federation/runtime-tools@2.9.7)(@swc/helpers@0.5.24))(typescript@7.1.2)(webpack@5.114.0(lightningcss@1.33.0)(postcss@8.5.35))':
+  '@module-federation/enhanced@2.9.7(@rspack/core@2.3.7(@module-federation/runtime-tools@2.9.7)(@swc/helpers@0.5.24))(typescript@7.1.2)(webpack@5.114.1(lightningcss@1.33.0)(postcss@8.5.35))':
     dependencies:
       '@module-federation/bridge-react-webpack-plugin': 2.9.7
       '@module-federation/cli': 2.9.7(typescript@7.1.2)
@@ -2255,7 +2255,7 @@ snapshots:
       tapable: 2.3.0
     optionalDependencies:
       typescript: 7.1.2
-      webpack: 5.114.0(lightningcss@1.33.0)(postcss@8.5.35)
+      webpack: 5.114.1(lightningcss@1.33.0)(postcss@8.5.35)
     transitivePeerDependencies:
       - '@rspack/core'
       - bufferutil
@@ -2282,16 +2282,16 @@ snapshots:
       - utf-8-validate
       - vue-tsc
 
-  '@module-federation/node@2.7.57(@rspack/core@2.3.7(@module-federation/runtime-tools@2.9.7)(@swc/helpers@0.5.24))(typescript@7.1.2)(webpack@5.114.0(lightningcss@1.33.0)(postcss@8.5.35))':
+  '@module-federation/node@2.7.57(@rspack/core@2.3.7(@module-federation/runtime-tools@2.9.7)(@swc/helpers@0.5.24))(typescript@7.1.2)(webpack@5.114.1(lightningcss@1.33.0)(postcss@8.5.35))':
     dependencies:
-      '@module-federation/enhanced': 2.9.7(@rspack/core@2.3.7(@module-federation/runtime-tools@2.9.7)(@swc/helpers@0.5.24))(typescript@7.1.2)(webpack@5.114.0(lightningcss@1.33.0)(postcss@8.5.35))
+      '@module-federation/enhanced': 2.9.7(@rspack/core@2.3.7(@module-federation/runtime-tools@2.9.7)(@swc/helpers@0.5.24))(typescript@7.1.2)(webpack@5.114.1(lightningcss@1.33.0)(postcss@8.5.35))
       '@module-federation/runtime': 2.9.7
       '@module-federation/sdk': 2.9.7
       encoding: 0.1.13
       node-fetch: 2.7.0(encoding@0.1.13)
       tapable: 2.3.0
     optionalDependencies:
-      webpack: 5.114.0(lightningcss@1.33.0)(postcss@8.5.35)
+      webpack: 5.114.1(lightningcss@1.33.0)(postcss@8.5.35)
     transitivePeerDependencies:
       - '@rspack/core'
       - bufferutil
@@ -2299,10 +2299,10 @@ snapshots:
       - utf-8-validate
       - vue-tsc
 
-  '@module-federation/rsbuild-plugin@2.9.7(@rsbuild/core@2.3.10(@module-federation/runtime-tools@2.9.7))(@rspack/core@2.3.7(@module-federation/runtime-tools@2.9.7)(@swc/helpers@0.5.24))(typescript@7.1.2)(webpack@5.114.0(lightningcss@1.33.0)(postcss@8.5.35))':
+  '@module-federation/rsbuild-plugin@2.9.7(@rsbuild/core@2.3.10(@module-federation/runtime-tools@2.9.7))(@rspack/core@2.3.7(@module-federation/runtime-tools@2.9.7)(@swc/helpers@0.5.24))(typescript@7.1.2)(webpack@5.114.1(lightningcss@1.33.0)(postcss@8.5.35))':
     dependencies:
-      '@module-federation/enhanced': 2.9.7(@rspack/core@2.3.7(@module-federation/runtime-tools@2.9.7)(@swc/helpers@0.5.24))(typescript@7.1.2)(webpack@5.114.0(lightningcss@1.33.0)(postcss@8.5.35))
-      '@module-federation/node': 2.7.57(@rspack/core@2.3.7(@module-federation/runtime-tools@2.9.7)(@swc/helpers@0.5.24))(typescript@7.1.2)(webpack@5.114.0(lightningcss@1.33.0)(postcss@8.5.35))
+      '@module-federation/enhanced': 2.9.7(@rspack/core@2.3.7(@module-federation/runtime-tools@2.9.7)(@swc/helpers@0.5.24))(typescript@7.1.2)(webpack@5.114.1(lightningcss@1.33.0)(postcss@8.5.35))
+      '@module-federation/node': 2.7.57(@rspack/core@2.3.7(@module-federation/runtime-tools@2.9.7)(@swc/helpers@0.5.24))(typescript@7.1.2)(webpack@5.114.1(lightningcss@1.33.0)(postcss@8.5.35))
       '@module-federation/sdk': 2.9.7
     optionalDependencies:
       '@rsbuild/core': 2.3.10(@module-federation/runtime-tools@2.9.7)
@@ -3269,12 +3269,12 @@ snapshots:
 
   minimist@1.2.8: {}
 
-  minimizer-webpack-plugin@5.16.1(lightningcss@1.33.0)(postcss@8.5.35)(webpack@5.114.0(lightningcss@1.33.0)(postcss@8.5.35)):
+  minimizer-webpack-plugin@5.16.1(lightningcss@1.33.0)(postcss@8.5.35)(webpack@5.114.1(lightningcss@1.33.0)(postcss@8.5.35)):
     dependencies:
       jest-worker: 27.5.1
-      schema-utils: 4.8.7(webpack@5.114.0(lightningcss@1.33.0)(postcss@8.5.35))
+      schema-utils: 4.8.7(webpack@5.114.1(lightningcss@1.33.0)(postcss@8.5.35))
       terser: 5.51.4
-      webpack: 5.114.0(lightningcss@1.33.0)(postcss@8.5.35)
+      webpack: 5.114.1(lightningcss@1.33.0)(postcss@8.5.35)
     optionalDependencies:
       lightningcss: 1.33.0
       postcss: 8.5.35
@@ -3409,14 +3409,14 @@ snapshots:
       ajv-formats: 3.0.1
       ajv-keywords: 5.1.0(ajv@8.20.0)
 
-  schema-utils@4.8.7(webpack@5.114.0(lightningcss@1.33.0)(postcss@8.5.35)):
+  schema-utils@4.8.7(webpack@5.114.1(lightningcss@1.33.0)(postcss@8.5.35)):
     dependencies:
       '@types/json-schema': 7.0.15
       ajv: 8.20.0
       ajv-formats: 3.0.1
       ajv-keywords: 5.1.0(ajv@8.20.0)
     optionalDependencies:
-      webpack: 5.114.0(lightningcss@1.33.0)(postcss@8.5.35)
+      webpack: 5.114.1(lightningcss@1.33.0)(postcss@8.5.35)
 
   serve-handler@6.1.7:
     dependencies:
@@ -3591,7 +3591,7 @@ snapshots:
 
   webpack-sources@3.8.0: {}
 
-  webpack@5.114.0(lightningcss@1.33.0)(postcss@8.5.35):
+  webpack@5.114.1(lightningcss@1.33.0)(postcss@8.5.35):
     dependencies:
       '@types/estree': 1.0.11
       '@types/json-schema': 7.0.15
@@ -3604,8 +3604,8 @@ snapshots:
       events: 3.3.0
       graceful-fs: 4.2.12
       mime-db: 1.54.0
-      minimizer-webpack-plugin: 5.16.1(lightningcss@1.33.0)(postcss@8.5.35)(webpack@5.114.0(lightningcss@1.33.0)(postcss@8.5.35))
-      schema-utils: 4.8.7(webpack@5.114.0(lightningcss@1.33.0)(postcss@8.5.35))
+      minimizer-webpack-plugin: 5.16.1(lightningcss@1.33.0)(postcss@8.5.35)(webpack@5.114.1(lightningcss@1.33.0)(postcss@8.5.35))
+      schema-utils: 4.8.7(webpack@5.114.1(lightningcss@1.33.0)(postcss@8.5.35))
       tapable: 2.3.6
       watchpack: 2.6.4
       webpack-sources: 3.8.0
