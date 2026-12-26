@@ -1,5 +1,44 @@
 # Changelog
 
+## 1.1.3 (2026-12-26)
+
+## What's Changed
+* chore(deps): update dependency @rsbuild/core to v2.3.9 by @renovate[bot] in https://github.com/module-federation/tauri/pull/79
+* chore(deps): update dependency @module-federation/vite to v1.26.0 by @renovate[bot] in https://github.com/module-federation/tauri/pull/82
+* chore(deps): update rust crate serde to v1.0.230 by @renovate[bot] in https://github.com/module-federation/tauri/pull/81
+* chore(deps): update dependency @rsbuild/core to v2.3.10 by @renovate[bot] in https://github.com/module-federation/tauri/pull/84
+* chore(deps): update pnpm to v12.29.0 by @renovate[bot] in https://github.com/module-federation/tauri/pull/85
+* chore(deps): update googleapis/release-please-action action to v5.0.2 by @renovate[bot] in https://github.com/module-federation/tauri/pull/83
+* chore(deps): update dependency zephyr-rsbuild-plugin to v1.11.0 by @renovate[bot] in https://github.com/module-federation/tauri/pull/86
+* chore(deps): update rust dependencies by @renovate[bot] in https://github.com/module-federation/tauri/pull/89
+* chore(deps): update dependency @tauri-apps/cli to v2.13.1 by @renovate[bot] in https://github.com/module-federation/tauri/pull/88
+* chore(deps): lock file maintenance by @renovate[bot] in https://github.com/module-federation/tauri/pull/87
+* chore(deps): update dependency vite to v8.4.3 by @renovate[bot] in https://github.com/module-federation/tauri/pull/90
+* chore(deps): update googleapis/release-please-action action to v5.0.3 by @renovate[bot] in https://github.com/module-federation/tauri/pull/91
+* chore(deps): update dependency turbo to v2.11.15 by @renovate[bot] in https://github.com/module-federation/tauri/pull/92
+* chore(deps): update example app dependencies by @renovate[bot] in https://github.com/module-federation/tauri/pull/93
+* chore(deps): update dependency turbo to v2.11.16 by @renovate[bot] in https://github.com/module-federation/tauri/pull/94
+* chore(deps): update dependency turbo to v2.11.16 by @renovate[bot] in https://github.com/module-federation/tauri/pull/95
+* chore(deps): update pnpm to v12.30.0 by @renovate[bot] in https://github.com/module-federation/tauri/pull/96
+* chore(deps): update dependency turbo to v2.11.17 by @renovate[bot] in https://github.com/module-federation/tauri/pull/97
+* chore(deps): update dependency turbo to v2.11.17 by @renovate[bot] in https://github.com/module-federation/tauri/pull/98
+* chore(deps): update pnpm to v12.30.1 by @renovate[bot] in https://github.com/module-federation/tauri/pull/99
+* chore(deps): update dependency @rslib/core to v1.1.3 by @renovate[bot] in https://github.com/module-federation/tauri/pull/100
+* chore(deps): update example app dependencies by @renovate[bot] in https://github.com/module-federation/tauri/pull/101
+* chore(deps): update googleapis/release-please-action action to v5.0.4 by @renovate[bot] in https://github.com/module-federation/tauri/pull/104
+* chore(deps): update dependency webpack to v5.114.1 by @renovate[bot] in https://github.com/module-federation/tauri/pull/103
+* chore(deps): update dependency @module-federation/vite to v1.26.2 by @renovate[bot] in https://github.com/module-federation/tauri/pull/105
+* chore(deps): update example app dependencies by @renovate[bot] in https://github.com/module-federation/tauri/pull/106
+* chore(deps): update dependency zephyr-rsbuild-plugin to v1.11.1 by @renovate[bot] in https://github.com/module-federation/tauri/pull/107
+* chore(deps): update dependency @vitejs/plugin-react to v6.4.0 by @renovate[bot] in https://github.com/module-federation/tauri/pull/108
+* chore(deps): update rust crate thiserror to v2.0.23 by @renovate[bot] in https://github.com/module-federation/tauri/pull/109
+* chore(deps): update rust crate thiserror to v2.0.24 by @renovate[bot] in https://github.com/module-federation/tauri/pull/110
+* chore(deps): update example app dependencies by @renovate[bot] in https://github.com/module-federation/tauri/pull/111
+* chore(deps): update dependency @rslib/core to v1.1.4 by @renovate[bot] in https://github.com/module-federation/tauri/pull/112
+
+
+**Full Changelog**: https://github.com/module-federation/tauri/compare/1.1.2...1.1.3
+
 ## 1.1.2 (2026-12-10)
 
 ## What's Changed
